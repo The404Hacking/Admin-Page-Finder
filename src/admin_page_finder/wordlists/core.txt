@@ -1,0 +1,100 @@
+# Core admin paths (expanded)
+# Generic admin/login endpoints common across all platforms
+admin/
+admin
+admin/login
+admin/index
+administrator/
+administrator/login
+login
+signin
+sign-in
+sign_in
+auth/login
+auth/signin
+user/login
+users/login
+account/login
+accounts/login
+backend/
+backend/login
+controlpanel
+control-panel
+control_panel
+cp/
+cpanel/
+console/
+console/login
+manage/
+management/
+manager/
+manager/html
+panel/
+panel/login
+portal/
+portal/login
+dashboard
+dashboard/login
+cms/
+cms/login
+system/
+system/login
+secure/
+secure/login
+config/
+config/login
+settings/
+settings/login
+staff/
+staff/login
+moderator/
+moderator/login
+superuser/
+su/
+superadmin/
+superadmin/login
+root/
+root/login
+# WordPress
+wp-admin/
+wp-login.php
+wp/wp-admin/
+wp/wp-login.php
+# Joomla
+joomla/administrator/
+# Drupal
+drupal/user/login
+drupal/admin
+# Magento
+magento/admin
+# OpenCart
+opencart/admin
+# PrestaShop
+prestashop/admin
+# phpMyAdmin / Adminer
+phpmyadmin
+adminer.php
+# API-based admin endpoints
+api/admin
+api/admin/login
+api/v1/admin
+api/v1/auth/login
+api/v2/admin
+_admin/
+_admin/login
+# SSO / OAuth
+oauth/authorize
+oauth2/authorize
+sso/login
+saml/login
+# Misc
+backoffice/
+backoffice/login
+intranet/
+intranet/login
+internal/
+internal/login
+webmaster/
+webmaster/login
+sysadmin/
+sysadmin/login
